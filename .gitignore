@@ -1,0 +1,15 @@
+.DS_Store
+**/.DS_Store
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# 个人作答、批改记录与原始图片不公开
+**/作答与批改/
+**/原始作答/
+*批改*.md
+*作答*.md
+附件/
+*.jpg
+*.jpeg
+*.png
